@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["mod_resources","vanilla","fabric"]
+resourcePacks:["mod_resources","vanilla","fabric","file/FreshAnimations_v1.11.2_1.20.zip","file/Modern_Armors_v2.zip","file/Cobblemotion v1.6.zip","file/RCT-Trainers-Plus-2.2.zip","file/Cobblemon 3D Poke Rods 1.0.zip","file/3D Pokenavs.zip","file/Canon PC Wallpapers.zip","file/Wallpapers Plus! 2.0.zip","file/Resonant Battles v1.1.zip","file/E19 Cobblemon Minimap Icons.zip","file/Cobblemon Interface v1.6.0.zip","file/Cobblemon Interface Modded v1.9.4.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us

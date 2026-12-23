@@ -149,3 +149,4 @@ key_key.disable_voice_chat:key.keyboard.n:ALT
 key_key.hide_icons:key.keyboard.unknown:
 key_gui.xaero_minimap_settings:key.keyboard.y:ALT
 key_gui.xaero_new_waypoint:key.keyboard.u:ALT
+key_key.astoutline.open_config:key.keyboard.unknown:

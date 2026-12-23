@@ -4,7 +4,7 @@ Modpack de Cobblemon 1.8.4 para Minecraft 1.21.1 (NeoForge 21.1.268).
 
 ## Como instalar
 
-Baixe o pacote na [última release](https://github.com/MurilloDeNadai/computaria-cobblemon/releases/latest) e importe em um **perfil novo**. Depois, coloque os arquivos à parte na pasta `mods` do perfil. **Sem eles, você não entra no servidor.**
+Baixe o pacote na [última release](https://github.com/MurilloDeNadai/computaria-cobblemon/releases/latest) e importe em um **perfil novo**. Depois, coloque os arquivos à parte nas pastas indicadas abaixo. **Sem os mods, você não entra no servidor.**
 
 ### Modrinth App (arquivo `.mrpack`)
 
@@ -20,13 +20,21 @@ Baixe à parte estes 5 mods:
 
 ### CurseForge (arquivo `-curseforge.zip`)
 
-Baixe à parte só este mod:
+Baixe à parte este mod e coloque na pasta `mods`:
 
 | Mod | Arquivo |
 |---|---|
 | Cobblemon Pokemon Badges | [cobblemonpokemonbadges-neoforge-0.1.1.jar](https://cdn.modrinth.com/data/pPldOOeY/versions/xCPOrDQJ/cobblemonpokemonbadges-neoforge-0.1.1.jar) |
 
-A licença desses mods não permite que eles venham dentro do pacote.
+Baixe também estes três pacotes de recursos e coloque na pasta `resourcepacks`, **sem mudar o nome do arquivo**. Eles são opcionais: sem eles o jogo funciona, só perde as animações, os papéis de parede e as músicas de batalha.
+
+| Pacote | Arquivo |
+|---|---|
+| CobbleMotion | [Cobblemotion v1.6.zip](https://cdn.modrinth.com/data/lIDAJAby/versions/R7qJrnqr/Cobblemotion%20v1.6.zip) |
+| Wallpapers Plus | [Wallpapers Plus! 2.0.zip](https://cdn.modrinth.com/data/fR0AN6tJ/versions/WpwHLls7/Wallpapers%20Plus%21%202.0.zip) |
+| Resonant Battles | [Resonant Battles v1.1.zip](https://cdn.modrinth.com/data/jrT7BXsi/versions/6qn33JTo/Resonant%20Battles%20v1.1.zip) |
+
+A licença desses arquivos não permite que eles venham dentro do pacote.
 
 ## Lançar uma versão nova
 

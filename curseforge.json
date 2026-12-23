@@ -111,12 +111,6 @@
    "projeto": 448233,
    "arquivo": 9100286
   },
-  "mods/BetterPingDisplay-1.21.1-1.1.jar": {
-   "nome": "Better Ping Display [Forge/NeoForge]",
-   "licenca": "MIT",
-   "pagina": "https://modrinth.com/project/better-ping-display",
-   "modo": "embutir"
-  },
   "mods/citresewn_neopatcher-1.3.0-1.2.2.jar": {
    "nome": "CITResewnNeoPatcher",
    "licenca": "LicenseRef-Team-Durt-License-1.0",
@@ -947,6 +941,134 @@
    "nome": "Spawn Notification",
    "licenca": "MIT",
    "pagina": "https://modrinth.com/project/cobblemon-spawn-notification",
+   "modo": "embutir"
+  },
+  "mods/astoutline-3.6.0+mc1.21.1.jar": {
+   "nome": "Outline N' Stuff - Enchantments",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/outlinestuff",
+   "modo": "curseforge",
+   "projeto": 1553649,
+   "arquivo": 9090042
+  },
+  "mods/SmoothPlayerAnimations_Neoforge_1.21.1_2.1.0.jar": {
+   "nome": "SmoothPlayerAnimations",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/smoothplayeranimations",
+   "modo": "curseforge",
+   "projeto": 1664444,
+   "arquivo": 9537158
+  },
+  "mods/chat_heads-0.15.7-neoforge-1.21.jar": {
+   "nome": "Chat Heads",
+   "licenca": "MPL-2.0",
+   "pagina": "https://modrinth.com/project/chat-heads",
+   "modo": "embutir"
+  },
+  "mods/chatanimation-neoforge-1.3.6+mc1.21.jar": {
+   "nome": "Chat Animation [Smooth Chat]",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/chatanimation",
+   "modo": "embutir"
+  },
+  "mods/better_tab-2.2.1+1.21.1-neoforge.jar": {
+   "nome": "Better Tab Info",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/bettertabinfo",
+   "modo": "embutir"
+  },
+  "mods/reactivemusic-neoforge-1.3.5+1.21.1.jar": {
+   "nome": "Reactive Music",
+   "licenca": "GPL-3.0-only",
+   "pagina": "https://modrinth.com/project/reactive-music",
+   "modo": "curseforge",
+   "projeto": 960382,
+   "arquivo": 8530938
+  },
+  "resourcepacks/Cobblemon Interface v1.6.0.zip": {
+   "nome": "Cobblemon Interface",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblemon-interface",
+   "modo": "embutir"
+  },
+  "resourcepacks/Cobblemon Interface Modded v1.9.4.zip": {
+   "nome": "Cobblemon Interface: Modded",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblemon-interface-modded",
+   "modo": "embutir"
+  },
+  "resourcepacks/RCT-Trainers-Plus-2.2.zip": {
+   "nome": "Radical Cobblemon Trainer Textures Plus",
+   "licenca": "LGPL-3.0-or-later",
+   "pagina": "https://modrinth.com/project/rct-trainer-textures-plus",
+   "modo": "embutir"
+  },
+  "resourcepacks/Cobblemotion v1.6.zip": {
+   "nome": "CobbleMotion - Animation Resource Pack",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/cobblemotion",
+   "modo": "manual"
+  },
+  "resourcepacks/Cobblemon 3D Poke Rods 1.0.zip": {
+   "nome": "Cobblemon 3D Poke Rods",
+   "licenca": "CC-BY-NC-4.0",
+   "pagina": "https://modrinth.com/project/cobblemon-3d-poke-rods",
+   "modo": "embutir"
+  },
+  "resourcepacks/3D Pokenavs.zip": {
+   "nome": "Cobblemon: 3D Pokenavs",
+   "licenca": "GPL-3.0-only",
+   "pagina": "https://modrinth.com/project/cobblemon-3d-pokenavs",
+   "modo": "embutir"
+  },
+  "resourcepacks/Canon PC Wallpapers.zip": {
+   "nome": "Canon PC Wallpapers [Cobblemon]",
+   "licenca": "MPL-2.0",
+   "pagina": "https://modrinth.com/project/canon-pc-wallpapers",
+   "modo": "embutir"
+  },
+  "resourcepacks/Wallpapers Plus! 2.0.zip": {
+   "nome": "[Cobblemon] Wallpapers Plus!",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/cobblemon-wallpapers-plus",
+   "modo": "manual"
+  },
+  "resourcepacks/FreshAnimations_v1.11.2_1.20.zip": {
+   "nome": "Fresh Animations",
+   "licenca": "LicenseRef-See-Terms-of-Use-in-Description",
+   "pagina": "https://modrinth.com/project/fresh-animations",
+   "modo": "curseforge",
+   "projeto": 453763,
+   "arquivo": 9394023
+  },
+  "resourcepacks/E19 Cobblemon Minimap Icons.zip": {
+   "nome": "E19 - Cobblemon Minimap Icons",
+   "licenca": "MPL-2.0",
+   "pagina": "https://modrinth.com/project/e19_cobblemon_minimap_icons",
+   "modo": "embutir"
+  },
+  "resourcepacks/Resonant Battles v1.1.zip": {
+   "nome": "Resonant Battles - Battle Music",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/resonant-battles-battle-music",
+   "modo": "manual"
+  },
+  "resourcepacks/jor-Cobblemon-Music-Pack-2.1.zip": {
+   "nome": "jor's Cobblemon Music Pack (Reactive Music)",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblemon-music-pack",
+   "modo": "embutir"
+  },
+  "resourcepacks/Modern_Armors_v2.zip": {
+   "nome": "Modern Armors",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/modern-armors",
+   "modo": "embutir"
+  },
+  "mods/craft_config-1.1.12+1.21.1-neoforge.jar": {
+   "nome": "Craft Config Lib",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/craft-config",
    "modo": "embutir"
   }
  },
