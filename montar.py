@@ -12,6 +12,10 @@ versao, mods = idx['versionId'], cfg['mods']
 if len(sys.argv) > 1 and sys.argv[1].lstrip('v') != versao:
     sys.exit(f'A tag {sys.argv[1]} nao bate com a versao do pacote ({versao}).')
 
+nota = f'notas/{versao}.md'
+if not os.path.exists(nota) or 'Baixe à parte' not in open(nota, encoding='utf8').read():
+    sys.exit(f'{nota} precisa existir e trazer a lista de mods a parte ("Baixe à parte ...").')
+
 faltam = {f['path'] for f in idx['files']} ^ set(mods)
 if faltam:
     sys.exit(f'curseforge.json e o indice nao batem: {sorted(faltam)}')

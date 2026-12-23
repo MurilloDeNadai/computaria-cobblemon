@@ -1,0 +1,26 @@
+name: Atualizar notas das releases
+
+on:
+  push:
+    branches: [main]
+    paths: ['notas/**']
+
+permissions:
+  contents: write
+
+jobs:
+  notas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for f in notas/*.md; do
+            tag="v$(basename "$f" .md)"
+            if gh release view "$tag" > /dev/null 2>&1; then
+              gh release edit "$tag" --notes-file "$f"
+            fi
+          done

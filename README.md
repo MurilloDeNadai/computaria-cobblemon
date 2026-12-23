@@ -31,7 +31,7 @@ A licença desses mods não permite que eles venham dentro do pacote.
 ## Lançar uma versão nova
 
 1. Atualize `pack/` (inclusive o `versionId` em `pack/modrinth.index.json`) e `curseforge.json`.
-2. Escreva as novidades em `notas/<versão>.md`.
+2. Escreva as novidades em `notas/<versão>.md`, com a lista de mods à parte. Mudar uma nota depois atualiza a release.
 3. Envie a tag `v<versão>`. O GitHub monta os dois arquivos e publica a release.
 
 ## Créditos
