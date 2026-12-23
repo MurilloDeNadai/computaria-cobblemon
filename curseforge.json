@@ -936,6 +936,18 @@
    "licenca": "CC-BY-NC-4.0",
    "pagina": "https://modrinth.com/project/cobblemon-quest-reloaded",
    "modo": "embutir"
+  },
+  "mods/unchained-neoforge-1.8.4-1.7.4.jar": {
+   "nome": "Unchained",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblemon-unchained",
+   "modo": "embutir"
+  },
+  "mods/spawnnotification-neoforge-1.8.4-2.3.0.jar": {
+   "nome": "Spawn Notification",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblemon-spawn-notification",
+   "modo": "embutir"
   }
  },
  "so_no_curseforge": [

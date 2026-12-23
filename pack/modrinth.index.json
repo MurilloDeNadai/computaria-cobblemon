@@ -1,7 +1,7 @@
 {
  "game": "minecraft",
  "formatVersion": 1,
- "versionId": "1.0.3",
+ "versionId": "1.0.4",
  "name": "Computaria Cobblemon",
  "summary": "Cobblemon 1.8.4 NeoForge para o servidor computaria-cobblemon",
  "files": [
@@ -1191,6 +1191,21 @@
    "fileSize": 51513
   },
   {
+   "path": "mods/unchained-neoforge-1.8.4-1.7.4.jar",
+   "hashes": {
+    "sha1": "e42eb461a9b437a8e46e29be4cf3bc61941fd502",
+    "sha512": "6b75de91d19446a33cb68266dbeecbbdd9a623c35183d6bb1809ab5e9c44bde9c0408b5c36f775abaac8b0f62b7bb65d832f8c85a5987b69aa90fa67a70bae23"
+   },
+   "env": {
+    "client": "required",
+    "server": "required"
+   },
+   "downloads": [
+    "https://cdn.modrinth.com/data/wh0wnzrT/versions/l6IzYEZk/unchained-neoforge-1.8.4-1.7.4.jar"
+   ],
+   "fileSize": 150008
+  },
+  {
    "path": "mods/legendarymonuments-neoforge-1.21.1-8.2-Keep-Fighting.jar",
    "hashes": {
     "sha1": "8c3a6110ef5356e39b8647f6e8ddd6bc53915644",
@@ -1564,6 +1579,21 @@
     "https://cdn.modrinth.com/data/bI8Nt3uA/versions/P040FCFm/cobblenav-neoforge-2.5.0.jar"
    ],
    "fileSize": 1286429
+  },
+  {
+   "path": "mods/spawnnotification-neoforge-1.8.4-2.3.0.jar",
+   "hashes": {
+    "sha1": "468c94762c97fa0a5044035dba2852c3fc0e77f2",
+    "sha512": "c7f4f6f4907f21a49c649821e468a23bf9e1a7611a8617f352cf4332a27e074cfa594f6c6c07e061b1c8aaa5534186805c0b8513880de7551c4e7b76ca84adc4"
+   },
+   "env": {
+    "client": "required",
+    "server": "required"
+   },
+   "downloads": [
+    "https://cdn.modrinth.com/data/LPuJjiQz/versions/a7FXvXjK/spawnnotification-neoforge-1.8.4-2.3.0.jar"
+   ],
+   "fileSize": 250158
   },
   {
    "path": "mods/cobblemon-qol-suite-neoforge-3.1.1.jar",
