@@ -4,20 +4,36 @@ Modpack de Cobblemon 1.8.4 para Minecraft 1.21.1 (NeoForge 21.1.268).
 
 ## Como instalar
 
-1. Baixe [computaria-cobblemon-1.0.3.mrpack](../../raw/main/computaria-cobblemon-1.0.3.mrpack).
-2. No [Modrinth App](https://modrinth.com/app), crie uma instância importando esse arquivo. Use sempre um perfil novo.
-3. Baixe os 5 mods abaixo e coloque os arquivos na pasta `mods` do perfil. **Sem eles, você não entra no servidor.**
+Baixe o pacote na [última release](https://github.com/MurilloDeNadai/computaria-cobblemon/releases/latest) e importe em um **perfil novo**. Depois, coloque os arquivos à parte na pasta `mods` do perfil. **Sem eles, você não entra no servidor.**
+
+### Modrinth App (arquivo `.mrpack`)
+
+Baixe à parte estes 5 mods:
 
 | Mod | Arquivo |
 |---|---|
 | FTB Quests | [ftb-quests-neoforge-2101.1.42.jar](https://maven.ftb.dev/releases/dev/ftb/mods/ftb-quests-neoforge/2101.1.42/ftb-quests-neoforge-2101.1.42.jar) |
 | FTB Library | [ftb-library-neoforge-2101.1.41.jar](https://maven.ftb.dev/releases/dev/ftb/mods/ftb-library-neoforge/2101.1.41/ftb-library-neoforge-2101.1.41.jar) |
 | FTB Teams | [ftb-teams-neoforge-2101.1.12.jar](https://maven.ftb.dev/releases/dev/ftb/mods/ftb-teams-neoforge/2101.1.12/ftb-teams-neoforge-2101.1.12.jar) |
-| CobbleDex Mastery | [CDM-1.0.0-NeoForge.jar](https://www.curseforge.com/projects/1850426) |
-| Raid Den Plus | [RaidDenPlus-0.2.0-NeoForge.jar](https://www.curseforge.com/projects/1874291) |
+| CobbleDex Mastery | [CDM-1.0.0-NeoForge.jar](https://www.curseforge.com/minecraft/mc-mods/cobbledex-mastery/files/10027411) |
+| Raid Den Plus | [RaidDenPlus-0.2.0-NeoForge.jar](https://www.curseforge.com/minecraft/mc-mods/cobblemon-raid-den-plus/files/10460545) |
 
-Esses 5 ficam de fora do pacote porque a licença deles não permite redistribuição. Os demais mods são baixados direto do Modrinth.
+### CurseForge (arquivo `-curseforge.zip`)
+
+Baixe à parte só este mod:
+
+| Mod | Arquivo |
+|---|---|
+| Cobblemon Pokemon Badges | [cobblemonpokemonbadges-neoforge-0.1.1.jar](https://cdn.modrinth.com/data/pPldOOeY/versions/xCPOrDQJ/cobblemonpokemonbadges-neoforge-0.1.1.jar) |
+
+A licença desses mods não permite que eles venham dentro do pacote.
+
+## Lançar uma versão nova
+
+1. Atualize `pack/` (inclusive o `versionId` em `pack/modrinth.index.json`) e `curseforge.json`.
+2. Escreva as novidades em `notas/<versão>.md`.
+3. Envie a tag `v<versão>`. O GitHub monta os dois arquivos e publica a release.
 
 ## Créditos
 
-Baseado no modpack oficial do Cobblemon para NeoForge (MPL-2.0). Cada mod pertence ao seu autor e segue a própria licença.
+Baseado no modpack oficial do Cobblemon para NeoForge (MPL-2.0). Cada mod pertence ao seu autor e segue a própria licença; a lista completa está em [curseforge.json](curseforge.json).

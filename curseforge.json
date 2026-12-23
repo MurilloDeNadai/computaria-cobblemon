@@ -1,0 +1,973 @@
+{
+ "mods": {
+  "mods/emi_enchanting-0.1.2+1.21+neoforge.jar": {
+   "nome": "EMI Enchanting",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/emi-enchanting",
+   "modo": "embutir"
+  },
+  "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar": {
+   "nome": "Sodium Extra",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/sodium-extra",
+   "modo": "embutir"
+  },
+  "mods/enhanced_attack_indicator-1.1.1+1.21-forge.jar": {
+   "nome": "Enhanced Attack Indicator",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/enhanced-attack-indicator",
+   "modo": "embutir"
+  },
+  "mods/ferritecore-7.0.3-neoforge.jar": {
+   "nome": "FerriteCore",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/ferrite-core",
+   "modo": "embutir"
+  },
+  "mods/netherportalfix-neoforge-1.21.1-21.1.1.jar": {
+   "nome": "NetherPortalFix",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/netherportalfix",
+   "modo": "curseforge",
+   "projeto": 241160,
+   "arquivo": 5623547
+  },
+  "mods/mezz_config-1.21.1-neoforge-0.6.9-standalone.jar": {
+   "nome": "MezzConfig",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/mezzconfig",
+   "modo": "embutir"
+  },
+  "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar": {
+   "nome": "Xaero's World Map",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/xaeros-world-map",
+   "modo": "curseforge",
+   "projeto": 317780,
+   "arquivo": 9067277
+  },
+  "mods/enchdesc-neoforge-1.21.1-21.1.11.jar": {
+   "nome": "Enchantment Descriptions",
+   "licenca": "LGPL-2.1-only",
+   "pagina": "https://modrinth.com/project/enchantment-descriptions",
+   "modo": "embutir"
+  },
+  "mods/Cobblemon-neoforge-1.8.4+1.21.1.jar": {
+   "nome": "Cobblemon",
+   "licenca": "MPL-2.0",
+   "pagina": "https://modrinth.com/project/cobblemon",
+   "modo": "embutir"
+  },
+  "mods/PresenceFootsteps-1.11.0+1.21.jar": {
+   "nome": "Presence Footsteps",
+   "licenca": "LicenseRef-Polyform-Shield-1.0",
+   "pagina": "https://modrinth.com/project/presence-footsteps",
+   "modo": "embutir",
+   "texto_licenca": "https://polyformproject.org/licenses/shield/1.0.0"
+  },
+  "mods/prickle-neoforge-1.21.1-21.1.11.jar": {
+   "nome": "Prickle",
+   "licenca": "LGPL-2.1-only",
+   "pagina": "https://modrinth.com/project/prickle",
+   "modo": "embutir"
+  },
+  "mods/sodium-shadowy-path-blocks-neoforge-4.1.0.jar": {
+   "nome": "Sodium Shadowy Path Blocks (SSPB)",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/sodium-shadowy-path-blocks",
+   "modo": "embutir"
+  },
+  "mods/swingthrough-1.0.5+1.21.jar": {
+   "nome": "SwingThrough",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/swingthrough",
+   "modo": "embutir"
+  },
+  "mods/konkrete_neoforge_1.9.9_MC_1.21.jar": {
+   "nome": "Konkrete",
+   "licenca": "Apache-2.0",
+   "pagina": "https://modrinth.com/project/konkrete",
+   "modo": "embutir"
+  },
+  "mods/softimprints-neoforge-1.21.1-2.8.0.jar": {
+   "nome": "Soft Imprints",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/snow-imprints",
+   "modo": "embutir"
+  },
+  "mods/defaultoptions-neoforge-1.21.1-21.1.8.jar": {
+   "nome": "Default Options",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/default-options",
+   "modo": "curseforge",
+   "projeto": 232131,
+   "arquivo": 8498229
+  },
+  "mods/entityculling-neoforge-1.11.3-mc1.21.1.jar": {
+   "nome": "Entity Culling",
+   "licenca": "LicenseRef-tr7zw-Protective-License",
+   "pagina": "https://modrinth.com/project/entityculling",
+   "modo": "curseforge",
+   "projeto": 448233,
+   "arquivo": 9100286
+  },
+  "mods/BetterPingDisplay-1.21.1-1.1.jar": {
+   "nome": "Better Ping Display [Forge/NeoForge]",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/better-ping-display",
+   "modo": "embutir"
+  },
+  "mods/citresewn_neopatcher-1.3.0-1.2.2.jar": {
+   "nome": "CITResewnNeoPatcher",
+   "licenca": "LicenseRef-Team-Durt-License-1.0",
+   "pagina": "https://modrinth.com/project/cit-resewn-neopatcher",
+   "modo": "curseforge",
+   "projeto": 1129800,
+   "arquivo": 8994578
+  },
+  "mods/InvMove-0.9.3+1.21.1-NeoForge.jar": {
+   "nome": "InvMove",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/invmove",
+   "modo": "embutir"
+  },
+  "mods/BetterThirdPerson-neoforge-1.9.0.jar": {
+   "nome": "Better Third Person",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/better-third-person",
+   "modo": "curseforge",
+   "projeto": 435044,
+   "arquivo": 5965876
+  },
+  "mods/melody_neoforge_1.0.10_MC_1.21.jar": {
+   "nome": "Melody",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/melody",
+   "modo": "embutir"
+  },
+  "mods/particular-1.21.1-NeoForge-1.5.7.jar": {
+   "nome": "Particular ✨ Reforged",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/particular-reforged",
+   "modo": "embutir"
+  },
+  "resourcepacks/Better-Leaves-9.6.zip": {
+   "nome": "Motschen's Better Leaves",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/better-leaves",
+   "modo": "embutir"
+  },
+  "mods/bwncr-neoforge-1.21.1-3.20.4.jar": {
+   "nome": "Bad Wither No Cookie - Reloaded",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/bad-wither-no-cookie",
+   "modo": "embutir"
+  },
+  "mods/BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar": {
+   "nome": "Better Advancements",
+   "licenca": "LicenseRef-Dont-Be-a-Jerk",
+   "pagina": "https://modrinth.com/project/better-advancements",
+   "modo": "curseforge",
+   "projeto": 272515,
+   "arquivo": 5850587
+  },
+  "mods/reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar": {
+   "nome": "Reese's Sodium Options",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/reeses-sodium-options",
+   "modo": "embutir"
+  },
+  "mods/entity_texture_features-7.2.6-1.21-neoforge.jar": {
+   "nome": "[ETF] Entity Texture Features",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/entitytexturefeatures",
+   "modo": "embutir"
+  },
+  "mods/wakes-1.21.1-NeoForge-1.4.1.jar": {
+   "nome": "Wakes Reforged",
+   "licenca": "GPL-3.0-only",
+   "pagina": "https://modrinth.com/project/wakes-reforged",
+   "modo": "embutir"
+  },
+  "mods/particlerain-4.0.2+1.21.1-neoforge.jar": {
+   "nome": "Particle Rain",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/particle-rain",
+   "modo": "embutir"
+  },
+  "mods/shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar": {
+   "nome": "Shulker Box Tooltip",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/shulkerboxtooltip",
+   "modo": "embutir"
+  },
+  "mods/CraftPresence-2.7.1+1.21.1-neoforge.jar": {
+   "nome": "CraftPresence",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/craftpresence",
+   "modo": "embutir"
+  },
+  "mods/emi-1.1.24+1.21.1+neoforge.jar": {
+   "nome": "EMI",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/emi",
+   "modo": "embutir"
+  },
+  "mods/dynamiccrosshair-9.11+1.21.1-neoforge.jar": {
+   "nome": "Dynamic Crosshair",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/dynamiccrosshair",
+   "modo": "embutir"
+  },
+  "mods/languagereload-neoforge-1.21.1-1.0.2.jar": {
+   "nome": "LanguageReloadUnofficial",
+   "licenca": "GPL-3.0-only",
+   "pagina": "https://modrinth.com/project/languagereloadunofficial",
+   "modo": "embutir"
+  },
+  "mods/EMIProfessions-neoforge-1.21.1-1.0.3.jar": {
+   "nome": "EMI professions (EMIP)",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/emi-professions-emip",
+   "modo": "embutir"
+  },
+  "mods/better_tooltips-1.0.3.jar": {
+   "nome": "Better Tooltips",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/better_tooltips",
+   "modo": "embutir"
+  },
+  "mods/emi_ores-1.3+1.21.1+neoforge.jar": {
+   "nome": "EMI Ores",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/emi-ores",
+   "modo": "embutir"
+  },
+  "mods/craftingtweaks-neoforge-1.21.1-21.1.11.jar": {
+   "nome": "Crafting Tweaks",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/crafting-tweaks",
+   "modo": "curseforge",
+   "projeto": 233071,
+   "arquivo": 8697050
+  },
+  "mods/cloth-config-15.0.140-neoforge.jar": {
+   "nome": "Cloth Config API",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/cloth-config",
+   "modo": "embutir"
+  },
+  "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar": {
+   "nome": "YetAnotherConfigLib (YACL)",
+   "licenca": "LGPL-3.0-or-later",
+   "pagina": "https://modrinth.com/project/yacl",
+   "modo": "embutir"
+  },
+  "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar": {
+   "nome": "Clumps",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/clumps",
+   "modo": "embutir"
+  },
+  "mods/fancymenu_neoforge_3.9.14_MC_1.21.1.jar": {
+   "nome": "FancyMenu",
+   "licenca": "LicenseRef-DSMSLv3.1",
+   "pagina": "https://modrinth.com/project/fancymenu",
+   "modo": "curseforge",
+   "projeto": 367706,
+   "arquivo": 9002957
+  },
+  "mods/visuality-forge-3.0.0.jar": {
+   "nome": "Visuality: Reforged",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/visuality-forge",
+   "modo": "embutir"
+  },
+  "mods/letmedespawn-neoforge-1.21.1-1.26.10.2.jar": {
+   "nome": "Let Me Despawn",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/lmd",
+   "modo": "embutir"
+  },
+  "mods/monsters_in_the_closet-1.0.3+1.21-forge.jar": {
+   "nome": "Monsters in the Closet",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/monsters-in-the-closet",
+   "modo": "embutir"
+  },
+  "mods/citresewn-1.2.2+1.21.jar": {
+   "nome": "CIT Resewn",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cit-resewn",
+   "modo": "embutir"
+  },
+  "mods/fallingleaves-1.21.1-2.6.0.jar": {
+   "nome": "Falling Leaves (NeoForge/Forge)",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/fallingleavesforge",
+   "modo": "embutir"
+  },
+  "mods/jeed-1.21-2.3.5-neoforge.jar": {
+   "nome": "Just Enough Effect Descriptions (JEED)",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/just-enough-effect-descriptions-jeed",
+   "modo": "curseforge",
+   "projeto": 532286,
+   "arquivo": 9079612
+  },
+  "mods/KryptonFoxified-0.1.0+mc1.21.jar": {
+   "nome": "KryptonFoxified",
+   "licenca": "LGPL-3.0-or-later",
+   "pagina": "https://modrinth.com/project/krypton-foxified",
+   "modo": "embutir"
+  },
+  "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar": {
+   "nome": "Forgified Fabric API",
+   "licenca": "Apache-2.0",
+   "pagina": "https://modrinth.com/project/forgified-fabric-api",
+   "modo": "embutir"
+  },
+  "mods/kotlinforforge-5.12.0-all.jar": {
+   "nome": "Kotlin for Forge",
+   "licenca": "LGPL-2.1-only",
+   "pagina": "https://modrinth.com/project/kotlin-for-forge",
+   "modo": "embutir"
+  },
+  "mods/AmbientEnvironment-neoforge-1.21.1-18.0.0.2.jar": {
+   "nome": "Ambient Environment",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/ambient-environment",
+   "modo": "embutir"
+  },
+  "mods/BHMenu-NeoForge-1.21-2.4.4.jar": {
+   "nome": "BisectHosting Server Integration Menu",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/bisect-mod",
+   "modo": "curseforge",
+   "projeto": 1084468,
+   "arquivo": 7205496
+  },
+  "shaderpacks/ComplementaryReimagined_r5.9.3.zip": {
+   "nome": "Complementary Shaders - Reimagined",
+   "licenca": "LicenseRef-Custom",
+   "pagina": "https://modrinth.com/project/complementary-reimagined",
+   "modo": "curseforge",
+   "projeto": 627557,
+   "arquivo": 8884654
+  },
+  "mods/tipsmod-neoforge-1.21.1-21.1.3.jar": {
+   "nome": "Tips",
+   "licenca": "LGPL-2.1-only",
+   "pagina": "https://modrinth.com/project/tips",
+   "modo": "embutir"
+  },
+  "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar": {
+   "nome": "Xaero's Minimap",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/xaeros-minimap",
+   "modo": "curseforge",
+   "projeto": 263420,
+   "arquivo": 9067173
+  },
+  "mods/UniLib-1.2.1+1.21.1-neoforge.jar": {
+   "nome": "UniLib",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/unilib",
+   "modo": "embutir"
+  },
+  "mods/almanac-neoforge-1.21.1-1.26.10.3.jar": {
+   "nome": "Almanac",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/almanac",
+   "modo": "embutir"
+  },
+  "mods/InvMoveCompats-0.5.0+1.21.8-NeoForge.jar": {
+   "nome": "InvMoveCompats",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/invmovecompats",
+   "modo": "embutir"
+  },
+  "mods/appleskin-neoforge-mc1.21-3.0.9.jar": {
+   "nome": "AppleSkin",
+   "licenca": "Unlicense",
+   "pagina": "https://modrinth.com/project/appleskin",
+   "modo": "embutir"
+  },
+  "mods/entity_model_features-3.3.12-1.21-neoforge.jar": {
+   "nome": "[EMF] Entity Model Features",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/entity-model-features",
+   "modo": "embutir"
+  },
+  "mods/lambdynamiclights-3.1.4-neo-0+1.21.1.jar": {
+   "nome": "LambDynamicLights [Unofficial NeoForge]",
+   "licenca": "LicenseRef-The-Lambda-License",
+   "pagina": "https://modrinth.com/project/lambdynamiclights-unofficial-neoforge",
+   "modo": "curseforge",
+   "projeto": 1130792,
+   "arquivo": 5980174
+  },
+  "mods/sodium-neoforge-0.8.13+mc1.21.1.jar": {
+   "nome": "Sodium",
+   "licenca": "LicenseRef-Polyform-Shield-1.0.0",
+   "pagina": "https://modrinth.com/project/sodium",
+   "modo": "curseforge",
+   "projeto": 394468,
+   "arquivo": 8756580
+  },
+  "mods/notenoughanimations-neoforge-1.12.6-mc1.21.1.jar": {
+   "nome": "Not Enough Animations",
+   "licenca": "LicenseRef-tr7zw-Protective-License",
+   "pagina": "https://modrinth.com/project/not-enough-animations",
+   "modo": "curseforge",
+   "projeto": 433760,
+   "arquivo": 8925075
+  },
+  "mods/bookshelf-neoforge-1.21.1-21.1.81.jar": {
+   "nome": "Bookshelf",
+   "licenca": "LGPL-2.1-only",
+   "pagina": "https://modrinth.com/project/bookshelf-lib",
+   "modo": "embutir"
+  },
+  "mods/connector-2.0.0-beta.17+1.21.1-full.jar": {
+   "nome": "Sinytra Connector",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/connector",
+   "modo": "embutir"
+  },
+  "mods/cherishedworlds-neoforge-10.1.1+1.21.1.jar": {
+   "nome": "Cherished Worlds",
+   "licenca": "LGPL-3.0-or-later",
+   "pagina": "https://modrinth.com/project/cherished-worlds",
+   "modo": "embutir"
+  },
+  "mods/jei-1.21.1-neoforge-19.70.0.460.jar": {
+   "nome": "Just Enough Items (JEI)",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/jei",
+   "modo": "embutir"
+  },
+  "mods/lithium-neoforge-0.15.4+mc1.21.1.jar": {
+   "nome": "Lithium",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/lithium",
+   "modo": "embutir"
+  },
+  "mods/balm-neoforge-1.21.1-21.0.66.jar": {
+   "nome": "Balm",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/balm",
+   "modo": "curseforge",
+   "projeto": 531761,
+   "arquivo": 8969738
+  },
+  "mods/OpenLoader-neoforge-1.21.1-21.1.5.jar": {
+   "nome": "Open Loader",
+   "licenca": "LGPL-2.1-only",
+   "pagina": "https://modrinth.com/project/open-loader",
+   "modo": "embutir"
+  },
+  "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar": {
+   "nome": "Iris Shaders",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/iris",
+   "modo": "embutir"
+  },
+  "mods/mega_showdown-neoforge-1.3.3+1.8.4+1.21.1-release.jar": {
+   "nome": "Cobblemon: Mega Showdown",
+   "licenca": "LicenseRef-MEGA-SHOWDOWN-LICENSE-v2.1",
+   "pagina": "https://modrinth.com/project/cobblemon-mega-showdown",
+   "modo": "curseforge",
+   "projeto": 1189523,
+   "arquivo": 9343427
+  },
+  "mods/ATM x MSD [v5.0].jar": {
+   "nome": "Cobblemon: AllTheMons x Mega Showdown",
+   "licenca": "LicenseRef-AllTheMons-License-v3.3",
+   "pagina": "https://modrinth.com/project/allthemons-x-mega-showdown-legacy",
+   "modo": "curseforge",
+   "projeto": 1815873,
+   "arquivo": 9694596
+  },
+  "mods/zamega-neoforge-1.8.2+1.8.2.jar": {
+   "nome": "Navas ZA Megas",
+   "licenca": "LicenseRef-MEGA-SHOWDOWN-LICENSE-v2.1",
+   "pagina": "https://modrinth.com/project/navas-zamega",
+   "modo": "curseforge",
+   "projeto": 1452045,
+   "arquivo": 9153742
+  },
+  "mods/fightorflight-neoforge-0.12.0.jar": {
+   "nome": "Cobblemon Fight or Flight Reborn",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblemon-fight-or-flight-reborn",
+   "modo": "embutir"
+  },
+  "mods/SimpleTMs-neoforge-2.3.3.jar": {
+   "nome": "SimpleTMs: TMs and TRs for Cobblemon",
+   "licenca": "MPL-2.0",
+   "pagina": "https://modrinth.com/project/simpletms-tms-and-trs-for-cobblemon",
+   "modo": "embutir"
+  },
+  "mods/Only Bottle Caps-1.5.0-neoforge.jar": {
+   "nome": "Only Bottle Caps",
+   "licenca": "CC-BY-ND-4.0",
+   "pagina": "https://modrinth.com/project/only-bottle-caps",
+   "modo": "embutir"
+  },
+  "mods/legendarymonuments-neoforge-1.21.1-8.2-Keep-Fighting.jar": {
+   "nome": "Cobblemon: Legendary Monuments (CB 1.8 Version Out)",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/legendary-monuments",
+   "modo": "curseforge",
+   "projeto": 1263645,
+   "arquivo": 9064767
+  },
+  "mods/cobblemon-eld-1.1.3-neoforge-mc1.21.1-cob1.8.2.jar": {
+   "nome": "Cobblemon: Explore Legendary Dungeons!",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblemon-explore-legendary-dungeons",
+   "modo": "embutir"
+  },
+  "mods/cobblemon-hyperspace-wormholes-neoforge-2.4.0.jar": {
+   "nome": "Cobblemon: Hyperspace & Wormholes",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/cobblemon-hyperspace-wormholes",
+   "modo": "curseforge",
+   "projeto": 1788177,
+   "arquivo": 10463569
+  },
+  "mods/Cobblemon Cities & Structures-1.1.00.jar": {
+   "nome": "Cobblemon Cities & Structures",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblemon-cities-structures",
+   "modo": "embutir"
+  },
+  "mods/cobblemonopponents-neoforge-1.8.0.jar": {
+   "nome": "Cobblemon Trainer Structures",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/cobblemon-trainer-structures",
+   "modo": "curseforge",
+   "projeto": 1305471,
+   "arquivo": 8887700
+  },
+  "mods/cobblemonraiddens-neoforge-0.14.10+1.21.1.jar": {
+   "nome": "Cobblemon Raid Dens",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblemonraiddens",
+   "modo": "embutir"
+  },
+  "mods/CobblemonTrialsEdition-neoforge-3.0.1.jar": {
+   "nome": "Cobblemon Trials Edition",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblemon-trials-edition",
+   "modo": "embutir"
+  },
+  "mods/rustlingspots-neoforge-6.1.2.jar": {
+   "nome": "Cobblemon Rustling Spots",
+   "licenca": "MPL-2.0",
+   "pagina": "https://modrinth.com/project/cobblemon-rustling-spots",
+   "modo": "embutir"
+  },
+  "mods/cobblesafari-neoforge-1.21.1-0.4.1.jar": {
+   "nome": "CobbleSafari",
+   "licenca": "CC-BY-NC-SA-4.0",
+   "pagina": "https://modrinth.com/project/cobblesafari",
+   "modo": "embutir"
+  },
+  "mods/cobblesafari_raiddencompat-neoforge-1.21.1-0.2.0.jar": {
+   "nome": "Cobblesafari + Raid Den Compat",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblesafari-plus-raid-den-compat",
+   "modo": "embutir"
+  },
+  "mods/rctmod-neoforge-1.21.1-0.19.2-beta.jar": {
+   "nome": "Radical Cobblemon Trainers",
+   "licenca": "LicenseRef-MCOML",
+   "pagina": "https://modrinth.com/project/rctmod",
+   "modo": "curseforge",
+   "projeto": 1009534,
+   "arquivo": 8951132
+  },
+  "mods/more-radical-trainers-1.8.1.jar": {
+   "nome": "More Radical Trainers: SV",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/more-radical-trainers",
+   "modo": "embutir"
+  },
+  "mods/rad-gyms-neoforge-0.5.2.jar": {
+   "nome": "Rad Gyms [Cobblemon]",
+   "licenca": "GPL-3.0-only",
+   "pagina": "https://modrinth.com/project/rad-gyms",
+   "modo": "embutir"
+  },
+  "mods/cobblemonpokemonbadges-neoforge-0.1.1.jar": {
+   "nome": "Cobblemon Pokemon Badges",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/cobblemon-pokemon-badges",
+   "modo": "manual"
+  },
+  "mods/badgebox-neoforge-1.3.0.jar": {
+   "nome": "【Cobblemon】BadgeBox",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/cobblemon-badgebox",
+   "modo": "curseforge",
+   "projeto": 1034908,
+   "arquivo": 6530094
+  },
+  "mods/cobblemoncharms-1.8.1-neoforge.jar": {
+   "nome": "Cobblemon: Charms",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/cobblemon-charms",
+   "modo": "curseforge",
+   "projeto": 1560514,
+   "arquivo": 10523094
+  },
+  "mods/CobbleDollars-neoforge-2.0.0+Beta-6.1+1.21.1.jar": {
+   "nome": "CobbleDollars [Cobblemon Addon]",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/cobbledollars",
+   "modo": "curseforge",
+   "projeto": 859232,
+   "arquivo": 8484919
+  },
+  "mods/cobblemon_wonder_trade-neoforge-1.2.2.jar": {
+   "nome": "Cobblemon Wonder Trade",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/cobblemon-wonder-trade",
+   "modo": "curseforge",
+   "projeto": 1425541,
+   "arquivo": 7725599
+  },
+  "mods/futureshops-4.0.0+neoforge-1.21.1.jar": {
+   "nome": "Future Shops",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/future-shops",
+   "modo": "curseforge",
+   "projeto": 1523201,
+   "arquivo": 10377741
+  },
+  "mods/voicechat-neoforge-1.21.1-2.6.22.jar": {
+   "nome": "Simple Voice Chat",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/simple-voice-chat",
+   "modo": "curseforge",
+   "projeto": 416089,
+   "arquivo": 8601207
+  },
+  "mods/Cobbreeding-neoforge-2.4.1.jar": {
+   "nome": "Cobbreeding",
+   "licenca": "LicenseRef-MIT-no-AI-no-reupload",
+   "pagina": "https://modrinth.com/project/cobbreeding",
+   "modo": "embutir",
+   "texto_licenca": "https://fuzuki.dev/~fuzuki/mit-no-ai-no-reupload.txt"
+  },
+  "mods/Perfect Partners NeoForge 1.21.1.jar": {
+   "nome": "Cobblemon: Perfect Partners",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/perfectpartners",
+   "modo": "curseforge",
+   "projeto": 1525104,
+   "arquivo": 10315270
+  },
+  "mods/CobbleFurnies-NeoForge-1.21.1-1.2.1.jar": {
+   "nome": "CobbleFurnies",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblefurnies",
+   "modo": "embutir"
+  },
+  "mods/PastureLoot-neoforge-2.0.0+1.21.1.jar": {
+   "nome": "Cobblemon Pasture Loot",
+   "licenca": "LicenseRef-DrEmixam-Lab-License",
+   "pagina": "https://modrinth.com/project/cobblemon-pasture-loot",
+   "modo": "embutir",
+   "texto_licenca": "https://github.com/dremixam/CobblemonPastureLoot/blob/main/LICENSE.md"
+  },
+  "mods/cobblenav-neoforge-2.5.0.jar": {
+   "nome": "Cobblemon PokeNav",
+   "licenca": "MPL-2.0",
+   "pagina": "https://modrinth.com/project/cobblemon-pokenav",
+   "modo": "embutir"
+  },
+  "mods/cobblemon-qol-suite-neoforge-3.1.1.jar": {
+   "nome": "Cobblemon QoL Suite",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/cobblemon-qol-suite",
+   "modo": "curseforge",
+   "projeto": 1643198,
+   "arquivo": 10539949
+  },
+  "mods/toms_storage-1.21-2.4.2.jar": {
+   "nome": "Tom's Simple Storage Mod",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/toms-storage",
+   "modo": "embutir"
+  },
+  "mods/sophisticatedstorage-1.21.1-1.6.31.2284.jar": {
+   "nome": "Sophisticated Storage",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/sophisticated-storage",
+   "modo": "curseforge",
+   "projeto": 619320,
+   "arquivo": 10466964
+  },
+  "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar": {
+   "nome": "Sophisticated Backpacks",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/sophisticated-backpacks",
+   "modo": "curseforge",
+   "projeto": 422301,
+   "arquivo": 10219337
+  },
+  "mods/create-1.21.1-6.0.10.jar": {
+   "nome": "Create",
+   "licenca": "LicenseRef-Create-Mod-License",
+   "pagina": "https://modrinth.com/project/create",
+   "modo": "curseforge",
+   "projeto": 328085,
+   "arquivo": 7963363
+  },
+  "mods/create_encapsulated-1.2.3+1.21.1.jar": {
+   "nome": "Create: Encapsulated",
+   "licenca": "GPL-3.0-only",
+   "pagina": "https://modrinth.com/project/create-encapsulated",
+   "modo": "embutir"
+  },
+  "mods/create-cobblemon-integrations-0.3.9.jar": {
+   "nome": "Create : Cobblemon Integrations",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/create-cobblemon-integrations",
+   "modo": "embutir"
+  },
+  "mods/cobbleworkers-neoforge-2.0.7+1.8.3.jar": {
+   "nome": "Cobbleworkers",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/cobbleworkers",
+   "modo": "curseforge",
+   "projeto": 1296055,
+   "arquivo": 9393213
+  },
+  "mods/youre-in-grave-danger-neoforge-2.0.13.jar": {
+   "nome": "You're in Grave Danger",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/yigd",
+   "modo": "embutir"
+  },
+  "mods/waystones-neoforge-1.21.1-21.1.48.jar": {
+   "nome": "Waystones",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/waystones",
+   "modo": "curseforge",
+   "projeto": 245755,
+   "arquivo": 10031522
+  },
+  "mods/lootr-neoforge-1.21.1-1.11.38.128.jar": {
+   "nome": "Lootr",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/lootr",
+   "modo": "curseforge",
+   "projeto": 361276,
+   "arquivo": 10428478
+  },
+  "mods/comforts-neoforge-9.0.5+1.21.1.jar": {
+   "nome": "Comforts",
+   "licenca": "LGPL-3.0-or-later",
+   "pagina": "https://modrinth.com/project/comforts",
+   "modo": "embutir"
+  },
+  "mods/veinminer-neoforge-2.14.1+1.21.1.jar": {
+   "nome": "VeinMiner",
+   "licenca": "AGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/veinminer",
+   "modo": "embutir"
+  },
+  "mods/FarmersDelight-1.21.1-1.3.4.jar": {
+   "nome": "Farmer's Delight",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/farmers-delight",
+   "modo": "embutir"
+  },
+  "mods/handcrafted-neoforge-1.21.1-4.0.3.jar": {
+   "nome": "Handcrafted",
+   "licenca": "LicenseRef-Terrarium-Licence",
+   "pagina": "https://modrinth.com/project/handcrafted",
+   "modo": "curseforge",
+   "projeto": 538214,
+   "arquivo": 6330030
+  },
+  "mods/tectonic-3.0.28-neoforge-21.1.jar": {
+   "nome": "Tectonic",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/tectonic",
+   "modo": "embutir"
+  },
+  "mods/ScalableLux-0.1.0.1+neoforge.1cb1e91-all.jar": {
+   "nome": "ScalableLux",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/scalablelux",
+   "modo": "embutir"
+  },
+  "mods/Chunky-NeoForge-1.4.23.jar": {
+   "nome": "Chunky",
+   "licenca": "GPL-3.0-only",
+   "pagina": "https://modrinth.com/project/chunky",
+   "modo": "embutir"
+  },
+  "mods/counter-neoforge-1.8.4-1.9.5.jar": {
+   "nome": "Cobblemon Counter",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblemon-counter",
+   "modo": "embutir"
+  },
+  "mods/accessories-neoforge-1.1.0-beta.54+1.21.1.jar": {
+   "nome": "Accessories",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/accessories",
+   "modo": "embutir"
+  },
+  "mods/chipped-neoforge-1.21.1-4.0.2.jar": {
+   "nome": "Chipped",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/chipped",
+   "modo": "curseforge",
+   "projeto": 456956,
+   "arquivo": 5813117
+  },
+  "mods/timcore-neoforge-1.8.4-1.38.1.jar": {
+   "nome": "Cobblemon Tim Core",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/cobblemon-tim-core",
+   "modo": "embutir"
+  },
+  "mods/athena-neoforge-1.21.1-4.0.6.jar": {
+   "nome": "Athena",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/athena-ctm",
+   "modo": "embutir"
+  },
+  "mods/world_of_color-1.4.2.jar": {
+   "nome": "Create: World of Colors",
+   "licenca": "MPL-2.0",
+   "pagina": "https://modrinth.com/project/create-world-of-colors",
+   "modo": "embutir"
+  },
+  "mods/architectury-13.0.12-neoforge.jar": {
+   "nome": "Architectury API",
+   "licenca": "LGPL-3.0-only",
+   "pagina": "https://modrinth.com/project/architectury-api",
+   "modo": "embutir"
+  },
+  "mods/geckolib-neoforge-1.21.1-4.9.6.jar": {
+   "nome": "Geckolib",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/geckolib",
+   "modo": "embutir"
+  },
+  "mods/sophisticatedcore-1.21.1-1.5.52.2544.jar": {
+   "nome": "Sophisticated Core",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/sophisticated-core",
+   "modo": "curseforge",
+   "projeto": 618298,
+   "arquivo": 10466963
+  },
+  "mods/collective-1.21.1-9.7.jar": {
+   "nome": "Collective",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/collective",
+   "modo": "curseforge",
+   "projeto": 342584,
+   "arquivo": 10507204
+  },
+  "mods/lithostitched-1.8.1-neoforge-21.1.jar": {
+   "nome": "Lithostitched",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/lithostitched",
+   "modo": "embutir"
+  },
+  "mods/resourcefullib-neoforge-1.21-3.0.12.jar": {
+   "nome": "Resourceful Lib",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/resourceful-lib",
+   "modo": "embutir"
+  },
+  "mods/os-cobblemon-library-neoforge-1.7.1.jar": {
+   "nome": "OS Cobblemon Library",
+   "licenca": "LicenseRef-All-Rights-Reserved",
+   "pagina": "https://modrinth.com/project/os-cobblemon-library",
+   "modo": "curseforge",
+   "projeto": 1698981,
+   "arquivo": 9968344
+  },
+  "mods/KotlinLangForge-2.21.1-k2.5.0-3.0+neoforge.jar": {
+   "nome": "KotlinLangForge",
+   "licenca": "GPL-3.0-only",
+   "pagina": "https://modrinth.com/project/kotlin-lang-forge",
+   "modo": "embutir"
+  },
+  "mods/rctapi-neoforge-1.21.1-0.16.2-beta.jar": {
+   "nome": "Radical Cobblemon Trainers API",
+   "licenca": "LicenseRef-MCOML",
+   "pagina": "https://modrinth.com/project/rctapi",
+   "modo": "curseforge",
+   "projeto": 1152792,
+   "arquivo": 9149463
+  },
+  "mods/asymmetricbattles-neoforge-1.5.7+1.21.1.jar": {
+   "nome": "Asymmetric Battles API",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/asymmetric-battles-api",
+   "modo": "embutir"
+  },
+  "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar": {
+   "nome": "oωo (owo-lib)",
+   "licenca": "MIT",
+   "pagina": "https://modrinth.com/project/owo-lib",
+   "modo": "embutir"
+  },
+  "mods/TMTCF-NF-1.21.1-2.0.4.jar": {
+   "nome": "Tomtaru's Cobblemon and Farmer's Delight Tweaks",
+   "licenca": "MPL-2.0",
+   "pagina": "https://modrinth.com/project/tomtarus-cobblemon-and-farmers-delight-tweaks",
+   "modo": "embutir"
+  },
+  "mods/cobblemon_quests-reloaded-[1.21.1]-neoforge-2.0.2+1.8.jar": {
+   "nome": "Cobblemon Quests Reloaded",
+   "licenca": "CC-BY-NC-4.0",
+   "pagina": "https://modrinth.com/project/cobblemon-quest-reloaded",
+   "modo": "embutir"
+  }
+ },
+ "so_no_curseforge": [
+  {
+   "nome": "FTB Quests",
+   "ficheiro": "ftb-quests-neoforge-2101.1.42.jar",
+   "projeto": 289412,
+   "arquivo": 10412788
+  },
+  {
+   "nome": "FTB Library",
+   "ficheiro": "ftb-library-neoforge-2101.1.41.jar",
+   "projeto": 404465,
+   "arquivo": 10116940
+  },
+  {
+   "nome": "FTB Teams",
+   "ficheiro": "ftb-teams-neoforge-2101.1.12.jar",
+   "projeto": 404468,
+   "arquivo": 9434081
+  },
+  {
+   "nome": "CobbleDex Mastery",
+   "ficheiro": "CDM-1.0.0-NeoForge.jar",
+   "projeto": 1850426,
+   "arquivo": 10027411
+  },
+  {
+   "nome": "Raid Den Plus",
+   "ficheiro": "RaidDenPlus-0.2.0-NeoForge.jar",
+   "projeto": 1874291,
+   "arquivo": 10460545
+  }
+ ]
+}
