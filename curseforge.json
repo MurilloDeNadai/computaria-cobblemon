@@ -1,11 +1,5 @@
 {
  "mods": {
-  "mods/emi_enchanting-0.1.2+1.21+neoforge.jar": {
-   "nome": "EMI Enchanting",
-   "licenca": "MIT",
-   "pagina": "https://modrinth.com/project/emi-enchanting",
-   "modo": "embutir"
-  },
   "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar": {
    "nome": "Sodium Extra",
    "licenca": "LGPL-3.0-only",
@@ -201,12 +195,6 @@
    "pagina": "https://modrinth.com/project/craftpresence",
    "modo": "embutir"
   },
-  "mods/emi-1.1.24+1.21.1+neoforge.jar": {
-   "nome": "EMI",
-   "licenca": "MIT",
-   "pagina": "https://modrinth.com/project/emi",
-   "modo": "embutir"
-  },
   "mods/dynamiccrosshair-9.11+1.21.1-neoforge.jar": {
    "nome": "Dynamic Crosshair",
    "licenca": "LGPL-3.0-only",
@@ -219,22 +207,10 @@
    "pagina": "https://modrinth.com/project/languagereloadunofficial",
    "modo": "embutir"
   },
-  "mods/EMIProfessions-neoforge-1.21.1-1.0.3.jar": {
-   "nome": "EMI professions (EMIP)",
-   "licenca": "MIT",
-   "pagina": "https://modrinth.com/project/emi-professions-emip",
-   "modo": "embutir"
-  },
   "mods/better_tooltips-1.0.3.jar": {
    "nome": "Better Tooltips",
    "licenca": "LGPL-3.0-only",
    "pagina": "https://modrinth.com/project/better_tooltips",
-   "modo": "embutir"
-  },
-  "mods/emi_ores-1.3+1.21.1+neoforge.jar": {
-   "nome": "EMI Ores",
-   "licenca": "LGPL-3.0-only",
-   "pagina": "https://modrinth.com/project/emi-ores",
    "modo": "embutir"
   },
   "mods/craftingtweaks-neoforge-1.21.1-21.1.11.jar": {

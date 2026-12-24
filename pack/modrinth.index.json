@@ -1,25 +1,10 @@
 {
  "game": "minecraft",
  "formatVersion": 1,
- "versionId": "1.1.0",
+ "versionId": "1.1.1",
  "name": "Computaria Cobblemon",
  "summary": "Cobblemon 1.8.4 NeoForge para o servidor computaria-cobblemon",
  "files": [
-  {
-   "path": "mods/emi_enchanting-0.1.2+1.21+neoforge.jar",
-   "hashes": {
-    "sha512": "90944c8ff897fa98d0323fe94e4053fb89f43cbaf4fd28d6ad58134cea1469c9398e0c0edd4328a5530e1578ad2286ec5822292bf9c587182e5606dbfff218be",
-    "sha1": "02ad74769ffcec259fd9bb14a1760593f6182b5c"
-   },
-   "env": {
-    "server": "unsupported",
-    "client": "required"
-   },
-   "downloads": [
-    "https://cdn.modrinth.com/data/wbWoo11W/versions/ZyJ6TKvh/emi_enchanting-0.1.2%2B1.21%2Bneoforge.jar"
-   ],
-   "fileSize": 15680
-  },
   {
    "path": "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
    "hashes": {
@@ -471,21 +456,6 @@
    "fileSize": 1306084
   },
   {
-   "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
-   "hashes": {
-    "sha512": "f4c45ed686fe617311d6debadcb6ace5963e66f8cfe0cfed398231f081f87407070efc7a73c8b695d158f1d87a97180737b9107a46771e77df2bc9a7dc715ebd",
-    "sha1": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a"
-   },
-   "env": {
-    "server": "required",
-    "client": "required"
-   },
-   "downloads": [
-    "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar"
-   ],
-   "fileSize": 1111538
-  },
-  {
    "path": "mods/dynamiccrosshair-9.11+1.21.1-neoforge.jar",
    "hashes": {
     "sha1": "d35cddd8145a68029305b119af571ebf36e9cda5",
@@ -516,21 +486,6 @@
    "fileSize": 68022
   },
   {
-   "path": "mods/EMIProfessions-neoforge-1.21.1-1.0.3.jar",
-   "hashes": {
-    "sha512": "f720f58590e3098459c27e3579f36a00b66443b7c089e3fa9ef1399ed17587d51b046c69e2f07f6e21089fc85d58881a5b224d94a1b2f4738a0c6cbb2dd9c798",
-    "sha1": "db869b08e5d86188a259b2dfeeece6f94ea17630"
-   },
-   "env": {
-    "server": "unsupported",
-    "client": "required"
-   },
-   "downloads": [
-    "https://cdn.modrinth.com/data/LGVihYcz/versions/wGOa5uxT/EMIProfessions-neoforge-1.21.1-1.0.3.jar"
-   ],
-   "fileSize": 23543
-  },
-  {
    "path": "mods/better_tooltips-1.0.3.jar",
    "hashes": {
     "sha1": "ac67bc12905121dc52d6403edd2c4cc8d39a6b67",
@@ -544,21 +499,6 @@
     "https://cdn.modrinth.com/data/Z7rKZJ8k/versions/cnt6F6VI/better_tooltips-1.0.3.jar"
    ],
    "fileSize": 64441
-  },
-  {
-   "path": "mods/emi_ores-1.3+1.21.1+neoforge.jar",
-   "hashes": {
-    "sha512": "c5774be0eeda90253c4fa98aaf0006ecb50dbd62ef5027420385482cea21b3339abdfbe945ab1233101bac7f52663cd2860abde04941a818ac3da312d86fc4ee",
-    "sha1": "26e3f998295bae5178530d4bb217e824a2637121"
-   },
-   "env": {
-    "client": "required",
-    "server": "required"
-   },
-   "downloads": [
-    "https://cdn.modrinth.com/data/sG4TqDb8/versions/V2MXZKsX/emi_ores-1.3%2B1.21.1%2Bneoforge.jar"
-   ],
-   "fileSize": 116663
   },
   {
    "path": "mods/craftingtweaks-neoforge-1.21.1-21.1.11.jar",
